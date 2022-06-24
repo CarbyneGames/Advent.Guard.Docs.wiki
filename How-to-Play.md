@@ -1,2 +1,4 @@
-Advent Guard is a 
+How to you play Advent Guard?
+
+[Controls](Controls)
 
